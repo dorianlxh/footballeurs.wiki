@@ -34,9 +34,8 @@
 * Lieu
 
 ## Relations entre les objets
-
-Un joueur est de une ou plusieurs nationalités
-Un ou plusieurs joueurs ont joué à un ou plusieurs postes
-Un ou plusieurs joueurs ont remporté un ou plusieurs titres
-Un club a remporté un ou plusieurs titres
-Un ou plusieurs centre de formation se trouvent dans un pays
+* Un joueur est de une ou plusieurs nationalités
+* Un ou plusieurs joueurs ont joué à un ou plusieurs postes
+* Un ou plusieurs joueurs ont remporté un ou plusieurs titres
+* Un club a remporté un ou plusieurs titres
+* Un ou plusieurs centre de formation se trouvent dans un pays
