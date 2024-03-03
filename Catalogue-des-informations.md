@@ -16,6 +16,7 @@
 
 ## Club
 * Nom
+* Pays
 * Date de création
 * Entraineur (variable dans le temps, à réfléchir si entraineur et joueurs = personne)
 * Titres remportés
@@ -35,7 +36,10 @@
 
 ## Relations entre les objets
 * Un joueur est de une ou plusieurs nationalités
+* Un ou plusieurs joueurs jouent dans un club
 * Un ou plusieurs joueurs ont joué à un ou plusieurs postes
 * Un ou plusieurs joueurs ont remporté un ou plusieurs titres
+* Un ou plusieurs joueurs ont été formé dans un centre de formation
 * Un club a remporté un ou plusieurs titres
+* Un club se trouve dans un pays
 * Un ou plusieurs centre de formation se trouvent dans un pays
