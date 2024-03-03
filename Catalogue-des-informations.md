@@ -5,6 +5,7 @@
 * Prénom
 * Date de naissance
 * Nationalité
+* Taille
 * Numéro de maillot (variable dans le temps)
 * Poste (variable dans le temps)
 * Centre de formation
