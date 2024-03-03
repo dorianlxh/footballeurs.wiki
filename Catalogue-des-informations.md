@@ -12,3 +12,12 @@
 * Capitaine ?
 * Nombre de match joué
 * Nombre de goal marqué
+
+## Club
+* Nom
+* Date de création
+* Entraineur (variable dans le temps, à réfléchir si entraineur et joueurs = personne)
+* Titres remportés
+
+## Pays
+* Nom
