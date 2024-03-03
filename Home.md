@@ -4,6 +4,8 @@ Ce projet est créer dans le cadre du cours de Francesco Beretta "Application de
 
 # Analyse et observation
 
+[Liste des joueurs](https://github.com/dorianlxh/footballeurs/wiki/Liste-des-joueurs)
+
 [Catalogue des informations](https://github.com/dorianlxh/footballeurs/wiki/Catalogue-des-informations)
 
 [Problématique Questionnement](https://github.com/dorianlxh/footballeurs/wiki/Probl%C3%A9matique-Questionnement)
