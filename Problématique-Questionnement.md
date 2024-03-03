@@ -1,1 +1,7 @@
-Problématique et questionnement
+# Questions de recherche
+* Quel centre de formation forme le plus de talent ?
+* Longévité au club
+* Quel entraineur a remporté le plus de trophée ?
+* Quel poste marque le plus ?
+* Meilleur buteur 
+* Tendance des nationalités à un poste
