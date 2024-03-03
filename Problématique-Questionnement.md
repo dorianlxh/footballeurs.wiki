@@ -5,3 +5,4 @@
 * Quel poste marque le plus ?
 * Meilleur buteur 
 * Tendance des nationalités à un poste
+* Lien entre poste et titres personnels
