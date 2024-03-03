@@ -1,6 +1,6 @@
 # Objets et propriétés
 
-## Joueurs
+## Joueur
 * Nom
 * Prénom
 * Date de naissance
