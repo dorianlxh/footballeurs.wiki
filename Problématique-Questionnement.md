@@ -6,3 +6,4 @@
 * Meilleur buteur 
 * Tendance des nationalités à un poste
 * Lien entre poste et titres personnels
+* Est-ce qu'un membre de la famille dans le foot influence les carrières des joueurs ?
