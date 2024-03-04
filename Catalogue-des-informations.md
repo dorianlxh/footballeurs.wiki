@@ -26,9 +26,11 @@
 * Nom
 
 ## Titre
+La classe "Titre" regroupe les différents titres et trophées pouvant être gagné par un club ou un joueur.
 * Nom
 
 ## Poste
+Cette classe regroupe les postes auxquelles les joueurs peuvent jouer.
 * Nom
 
 ## Centre de formation
