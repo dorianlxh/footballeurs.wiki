@@ -4,7 +4,7 @@
 * Nom
 * Prénom
 * Date de naissance
-* Nationalité
+* Nationalité (nationalité sportive)
 * Taille
 * Numéro de maillot (variable dans le temps)
 * Poste (variable dans le temps)
