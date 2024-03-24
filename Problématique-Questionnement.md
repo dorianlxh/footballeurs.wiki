@@ -5,6 +5,7 @@
 * Quel poste marque le plus ?
 * Meilleur buteur 
 * Tendance des nationalités à un poste
+* Tendance des nationalités dans une ligue
 * Est-ce qu'un membre de la famille dans le foot influence les carrières des joueurs ?
 * Age lors de la première titularisation
 * Nombre de match joué et nombre de match joué par club
@@ -13,3 +14,4 @@
 * Quel club a eu les transferts les plus élevés en terme de cout ?
 * Est-ce que jouer à certain poste influence le nombre de trophée personnel remporté ?
 * Est-ce que l'âge d'un joueur influence sa légitimité à gagner un titre ? Un joueur plus jeune aura-t-il tendance à gagner plus facilement un ballon d'or ?
+* Est-ce que le budget d'un club influence son succès ?
