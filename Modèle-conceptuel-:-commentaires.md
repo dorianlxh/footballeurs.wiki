@@ -15,3 +15,18 @@ Entité permettant de faire une relation ternaire entre l'entité personne et cl
 
 ## Centre de formation
 Cette entité regroupe les centres de formation. Ils appartiennent à un club et des joueurs ont pu y être formé
+
+## Clubs
+Regroupe les clubs, les équipes
+
+## Championnat
+Regroupe les différentes ligues dans lesquelles les clubs peuvent jouer
+
+## Stade
+Regroupe les stades
+
+## Matchs
+Regroupe différents matchs. Entité liée aux entités club, championnat, stade et goal.
+
+## Goal
+Cette entité permet de répertorié les goals marqués par tel ou tel joueur dans tel ou tel match
