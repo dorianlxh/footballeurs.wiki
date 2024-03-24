@@ -1,0 +1,17 @@
+## Personne
+Cette entité regroupe toutes les personnes, joueurs, entraineur etc.
+
+## Poste
+Regroupe les différents postes (Milieu défensif central, ailier gauche...) du terrain sur lesquelles une personne peut jouer
+
+## Pays
+Regroupe les pays
+
+## Titre
+Regroupe les titres aussi bien personnels (ballon d'or) que d'équipe (champions league)
+
+## Transfert
+Entité permettant de faire une relation ternaire entre l'entité personne et club. Elle regroupe les transferts de personne vers les clubs en indiquant la date du transfert ainsi que le montant de ce dernier. Cette entité sert d'historique.
+
+## Centre de formation
+Cette entité regroupe les centres de formation. Ils appartiennent à un club et des joueurs ont pu y être formé
