@@ -12,3 +12,4 @@
 * Est-ce que l'âge d'un joueur a un impact sur le montant d'un transfert ?
 * Quel club a eu les transferts les plus élevés en terme de cout ?
 * Est-ce que jouer à certain poste influence le nombre de trophée personnel remporté ?
+* Est-ce que l'âge d'un joueur influence sa légitimité à gagner un titre ?
