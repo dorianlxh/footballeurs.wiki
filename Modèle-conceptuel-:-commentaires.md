@@ -30,6 +30,3 @@ Regroupe différents matchs. Entité liée aux entités club, championnat, stade
 
 ## Goal
 Cette entité permet de répertorié les goals marqués par tel ou tel joueur dans tel ou tel match
-
-# MCD
-[MCD](MCD-MLD/mcd_2.png)
