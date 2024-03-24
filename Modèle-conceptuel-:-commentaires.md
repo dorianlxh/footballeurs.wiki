@@ -1,3 +1,6 @@
+# MCD
+Il se trouve à l'emplacement suivant : MCD-MLD/mcd.jpg (impossible de faire un lien cliquable)
+
 ## Personne
 Cette entité regroupe toutes les personnes, joueurs, entraineur etc.
 
