@@ -9,5 +9,6 @@
 * Age lors de la première titularisation
 * Nombre de match joué et nombre de match joué par club
 * Dans quel club a-t-il joué avant ? Et après ? Quel à été le montant de ces transferts ?
+* Est-ce que l'âge d'un joueur a un impact sur le montant d'un transfert ?
 * Quel club a eu les transferts les plus élevés en terme de cout ?
 * Est-ce que jouer à certain poste influence le nombre de trophée personnel remporté ?
