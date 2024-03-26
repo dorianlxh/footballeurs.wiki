@@ -1,6 +1,6 @@
 # MCD
 ![MCD](https://raw.githubusercontent.com/dorianlxh/footballeurs/master/MCD-MLD/mcd.jpg)
-[Lien](https://raw.githubusercontent.com/dorianlxh/footballeurs/master/MCD-MLD/mcd.jpg)
+[Lien](/dorianlxh/footballeurs/master/MCD-MLD/mcd.jpg)
 
 ## Personne
 Cette entité regroupe toutes les personnes, joueurs, entraineur etc.
