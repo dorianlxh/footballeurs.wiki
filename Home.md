@@ -9,3 +9,9 @@ Ce projet est créé dans le cadre du cours de Francesco Beretta "Application de
 [Catalogue des informations](https://github.com/dorianlxh/footballeurs/wiki/Catalogue-des-informations)
 
 [Problématique Questionnement](https://github.com/dorianlxh/footballeurs/wiki/Probl%C3%A9matique-Questionnement)
+
+# Modélisation
+
+[Modèle conceptuel : commentaires](https://github.com/dorianlxh/footballeurs/wiki/Mod%C3%A8le-conceptuel-:-commentaires)
+
+[Modèle logique de données](https://github.com/dorianlxh/footballeurs/wiki/Mod%C3%A8le-logique-de-donn%C3%A9es)
