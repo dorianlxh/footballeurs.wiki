@@ -499,7 +499,7 @@
   <tr>
     <td><a href="http://dbpedia.org/property/nationality">http://dbpedia.org/property/nationality</a></td>
     <td><pre>14</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre>Etonnant !</pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/co">http://dbpedia.org/property/co</a></td>
