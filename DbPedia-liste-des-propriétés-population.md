@@ -569,7 +569,7 @@
   <tr>
     <td><a href="http://dbpedia.org/property/nationality">http://dbpedia.org/property/nationality</a></td>
     <td><pre>4</pre></td>
-    <td><pre>     </pre></td>
+    <td><pre>Le résultat est étonnant</pre></td>
   </tr>
   <tr>
     <td><a href="http://dbpedia.org/property/salign">http://dbpedia.org/property/salign</a></td>
