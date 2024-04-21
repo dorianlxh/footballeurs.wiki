@@ -1332,22 +1332,3 @@
     <td><pre>     </pre></td>
   </tr>
 </table>
-
-## Requête
-
-`PREFIX dbr: <http://dbpedia.org/resource/>
- PREFIX dbo: <http://dbpedia.org/ontology/>
- SELECT ?p1 (COUNT(*) as ?eff) ('     ' AS ?notes)
- WHERE { 
-    {
-         {dbr:Real_Madrid_CF ?p ?o1.}
- 
-}
-?o1 a dbo:Person;
- dbp:birthDate | dbo:birthDate ?birthDate;
-    ?p1 ?o2.
- BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
- FILTER ( (?birthYear >= 1800  )) 
-  }
- GROUP BY ?p1
- ORDER BY DESC(?eff)`
