@@ -18,3 +18,5 @@ Ce projet est créé dans le cadre du cours de Francesco Beretta "Application de
 
 # Récupération et analyse de données existantes
 * [Table des propriétés avec commentaires](https://github.com/dorianlxh/footballeurs/wiki/DbPedia-liste-des-propri%C3%A9t%C3%A9s-population)
+
+*[Exploration ‐ DBPedia, Wikidata, Python](https://github.com/dorianlxh/footballeurs/wiki/Exploration-%E2%80%90-DBPedia,-Wikidata,-Python)
