@@ -26,5 +26,8 @@ Indiquer le chemin de l'exécutable.
 
 ![image](https://github.com/dorianlxh/footballeurs/assets/161304125/24956563-7d2a-43a7-a04e-22e3faee0a6d)
 
+### Résultat
+
+![image](https://github.com/dorianlxh/footballeurs/assets/161304125/5d639d86-b634-4f62-a2ee-d8d5de325fb4)
 
 
