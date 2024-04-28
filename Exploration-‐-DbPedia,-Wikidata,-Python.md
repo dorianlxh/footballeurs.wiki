@@ -41,7 +41,7 @@ Ici, nous ferons une boucle tant que pour remplacer le dbr de notre requête par
 ### Résultat
 ![image](https://github.com/dorianlxh/footballeurs/assets/161304125/299325db-3774-4d16-8ad0-cdfac8580fb5)
 
-# Nationalité sportive
+# Nationalité sportive - Solution Wikidata
 <div class="snippet-clipboard-content notranslate position-relative overflow-auto"><pre class="notranslate"><code>SELECT ?player ?playerLabel ?nationalityLabel WHERE {
   ?player wdt:P54 wd:Q8682;    # Propriété P54 pour l'équipe (Real Madrid)
           wdt:P106 wd:Q937857. # Propriété P106 pour l'occupation
