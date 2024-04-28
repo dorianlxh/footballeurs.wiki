@@ -11,3 +11,13 @@ Je souhaitais utiliser comme interpréteur python miniconda3, visual studio code
 ### Installation de SparqlWrapper
 Utiliser le terminal de miniconda et activer notre environnement (cela permet d'installer notre librairie uniquement dans le cadre de ce projet)
 > `pip install sparqlwrapper`
+### Configuration VSCode
+Pour programmer en python dans VSCode, il nous faut d'abord installer l'extension officiel python puis configurer notre interpréteur. Pour configurer l'interpréteur : File > Preferences > Settings puis rechercher python dans la bar de recherche.
+
+![image](https://github.com/dorianlxh/footballeurs/assets/161304125/5082adec-76cc-448b-b85b-c6dc77fca413)
+
+Mettre le chemin de notre interpréteur python se trouvant dans notre environnement miniconda.
+
+![image](https://github.com/dorianlxh/footballeurs/assets/161304125/2fc7c445-aeec-479c-b693-fc507ca1f5f4)
+
+Indiquer le chemin de l'exécutable.
