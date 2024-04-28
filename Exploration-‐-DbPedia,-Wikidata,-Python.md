@@ -23,6 +23,7 @@ Mettre le chemin de notre interpréteur python se trouvant dans notre environnem
 Indiquer le chemin de l'exécutable.
 
 ## Récupération URi DBpedia
+### Code
 
 ![image](https://github.com/dorianlxh/footballeurs/assets/161304125/24956563-7d2a-43a7-a04e-22e3faee0a6d)
 
