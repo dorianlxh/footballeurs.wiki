@@ -6,3 +6,8 @@ Tout d'abord, j'ai dû me demander ce dont j'allais avoir besoin et comment je p
 * Une requêtes Sparql contactant dbpedia et retournant les URI des joueurs de ma liste
 * Une requêtes Sparql contactant dbpedia me retournant l'identifiant wikidata de mes joueurs
 * Une requêtes Sparql me retournant la nationalité sportive des joueurs de ma liste
+## Environnement de développement
+Je souhaitais utiliser comme interpréteur python miniconda3, visual studio code comme éditeur de code ainsi que SparqlWrapper comme librairie. 
+### Installation de SparqlWrapper
+Utiliser le terminal de miniconda et activer notre environnement (cela permet d'installer notre librairie uniquement dans le cadre de ce projet)
+> `pip install sparqlwrapper`
