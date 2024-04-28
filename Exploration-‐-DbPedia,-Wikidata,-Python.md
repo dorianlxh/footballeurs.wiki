@@ -32,3 +32,5 @@ Indiquer le chemin de l'exécutable.
 ![image](https://github.com/dorianlxh/footballeurs/assets/161304125/5d639d86-b634-4f62-a2ee-d8d5de325fb4)
 
 
+## Récupération identifiant wikidata
+Ici, nous ferons une boucle tant que pour remplacer le dbr de notre requête par un uri de notre liste. Évidemment, cela n'est pas DU TOUT optimisé dans le cas d'une grosse liste (300 éléments dans la liste = 300 requêtes) donc pour le test j'ai créé une liste avec uniquement deux éléments.
