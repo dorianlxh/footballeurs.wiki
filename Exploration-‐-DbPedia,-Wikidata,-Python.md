@@ -1,2 +1,8 @@
-# Nationalité
+# Premier pas : Wikidata, python, dbpedia
 Lors de mes premières recherches, je souhaitais récupérer les nationalités des joueurs de ma liste depuis dbpedia. En effet, dbpedia regroupant les données trouvable dans les infoboxs, je pensais qu'il était possible de récupérer les nationalités grâce à un dbo:nationality. Après vérification, j'ai compris que ce dbo n'existait pas. J'ai donc réfléchis à une alternative mixant dbpedia, wikidata et python. Très vite après avoir commencé, j'ai compris que cela n'allait pas être optimisé et j'ai donc décidé de simplement récupérer les nationalités sportives des joueurs depuis wikidata. Malgré tout, je me suis dis que créer un script permettant de faire ce travail était une bonne porte d'entrée pour améliorer ma compréhension de cet univers. J'ai donc continué mon programme et, bien qu'il ne soit pas recommandé de l'utiliser, je vais le documenter ici.
+## Réflexion & Prérequis
+Tout d'abord, j'ai dû me demander ce dont j'allais avoir besoin et comment je programmerais cela :
+* Une librairie python pour faire des requêtes Sparql depuis mon ide, j'ai donc utilisé SparqlWrapper
+* Une requêtes Sparql contactant dbpedia et retournant les URI des joueurs de ma liste
+* Une requêtes Sparql contactant dbpedia me retournant l'identifiant wikidata de mes joueurs
+* Une requêtes Sparql me retournant la nationalité sportive des joueurs de ma liste
