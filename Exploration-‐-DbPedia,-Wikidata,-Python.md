@@ -23,16 +23,8 @@ Mettre le chemin de notre interpréteur python se trouvant dans notre environnem
 Indiquer le chemin de l'exécutable.
 
 ## Récupération URi DBpedia
-Nous allons récupérer nos uri dans une liste python : 
-`player_list_uri_dbPedia=[]
-`
 
-Nous devons créer un objet SPARQLWrapper indiquant sur quel serveur faire des requêtes puis sous quel format retourner les informations (ici en JSON) : 
-
-`db_sparql = SPARQLWrapper("https://dbpedia.org/sparql")`
-
-`db_sparql.setReturnFormat(JSON)
-`
+![image](https://github.com/dorianlxh/footballeurs/assets/161304125/24956563-7d2a-43a7-a04e-22e3faee0a6d)
 
 
 
