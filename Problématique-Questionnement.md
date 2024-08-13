@@ -1,3 +1,6 @@
+# Présentation du projet de recherche
+L'objectif de ce projet est de comprendre des événements liés au football qui ne p
+
 # Questions de recherche
 * Quel centre de formation forme le plus de talent ?
 * Longévité au club
