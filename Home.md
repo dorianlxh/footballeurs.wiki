@@ -1,7 +1,4 @@
-# Etude des joueurs du Real Madrid
-
-Ce projet est créé dans le cadre du cours de Francesco Beretta "Application de méthodes numériques pour les sciences humaines et historiques". Il vise à comprendre comment nous pouvons produire du savoir pour les sciences humaines à l'aide d'outils numériques.
-# Analyse et observation
+# Etude relatif au football
 
 * [Liste des joueurs](https://github.com/dorianlxh/footballeurs/wiki/Liste-des-joueurs)
 
