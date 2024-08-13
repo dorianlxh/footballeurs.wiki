@@ -1,0 +1,1 @@
+[Requêtes SPARQL commentées](https://github.com/dorianlxh/footballeurs/blob/master/Dossier-Examen/SPARQL/requete.txt)
