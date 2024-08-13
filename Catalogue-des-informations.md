@@ -19,7 +19,7 @@
 * Nom
 * Pays
 * Date de création
-* Entraineur (variable dans le temps, à réfléchir si entraineur et joueurs = personne)
+* Entraineur (variable dans le temps)
 * Titres remportés
 
 ## Pays
