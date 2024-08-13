@@ -37,6 +37,20 @@ Cette classe regroupe les postes auxquelles les joueurs peuvent jouer.
 * Nom
 * Lieu
 
+## Goals
+* Temps
+* Joueurs ayant marqué
+* Match durant lequel le but a été marqué
+
+## Match
+* date du match
+* Championnat, dans quel championnat le but a été marqué (ligue des champions, premier league etc)
+* Equipes qui s'affrontent
+
+## Championnats
+* Nom
+* Pays dans lequel se joue ce championnat
+
 ## Relations entre les objets
 * Un joueur est de une ou plusieurs nationalités
 * Un ou plusieurs joueurs jouent dans un club
