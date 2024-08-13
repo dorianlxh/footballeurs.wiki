@@ -1,5 +1,14 @@
 # Présentation du projet de recherche
-Ce projet est créé dans le cadre du cours de Francesco Beretta "Application de méthodes numériques pour les sciences humaines et historiques". Il vise à comprendre comment nous pouvons produire du savoir pour les sciences humaines à l'aide d'outils numériques. L'étude mené durant ce projet a pour thème le football. L'objectif de ce projet est de comprendre des événements liés au football nécessitant l'observation de tendance se basant sur un grand nombre de données.
+Ce projet est créé dans le cadre du cours de Francesco Beretta "Application de méthodes numériques pour les sciences humaines et historiques". Il vise à comprendre comment nous pouvons produire du savoir pour les sciences humaines à l'aide d'outils numériques. L'étude mené durant ce projet a pour thème le football. L'objectif de ce projet est de comprendre des événements liés au football nécessitant l'observation de tendance se basant sur un grand nombre de données. 
+
+Le projet se décompose en quatre phases : 
+1. Une phase exploratoire durant laquelle nous notons nos questions et cherchons des banques de données.
+
+2. Une phase de conceptualisation de notre base de données en fonction des questions auxquelles nous souhaitons répondre. Cela se fait d'abord "sur papier" à l'aide d'un modèle conceptuel de données et d'un modèle logique se concrétisant de manière numérique par une base de données relationnel.
+
+3. Une phase de récupération et de nettoyage des données récupérées depuis une banque de données comme wikidata par exemple.
+
+4. Une phase d'analyse des données à l'aide de graphique.
 
 # Analyse et observation
 
