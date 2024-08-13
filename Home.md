@@ -1,4 +1,4 @@
-# Etude relatif au football
+# Analyse et observation
 
 * [Liste des joueurs](https://github.com/dorianlxh/footballeurs/wiki/Liste-des-joueurs)
 
