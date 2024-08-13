@@ -1,5 +1,5 @@
 # Présentation du projet de recherche
-L'objectif de ce projet est de comprendre des événements liés au football qui ne p
+Ce projet est créé dans le cadre du cours de Francesco Beretta "Application de méthodes numériques pour les sciences humaines et historiques". Il vise à comprendre comment nous pouvons produire du savoir pour les sciences humaines à l'aide d'outils numériques. L'étude mené durant ce projet a pour thème le football. L'objectif de ce projet est de comprendre des événements liés au football nécessitant l'observation de tendance se basant sur un grand nombre de données
 
 # Questions de recherche
 * Quel centre de formation forme le plus de talent ?
