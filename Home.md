@@ -28,3 +28,5 @@ Le projet se décompose en quatre phases :
 * [Table des propriétés avec commentaires](https://github.com/dorianlxh/footballeurs/wiki/DbPedia-liste-des-propri%C3%A9t%C3%A9s-population)
 
 * [Exploration ‐ DBPedia, Wikidata, Python](https://github.com/dorianlxh/footballeurs/wiki/Exploration-%E2%80%90-DBPedia,-Wikidata,-Python)
+
+* [Requêtes SPARQL](https://github.com/dorianlxh/footballeurs/wiki/Requ%C3%AAtes-SPARQL)
