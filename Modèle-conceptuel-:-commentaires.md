@@ -26,10 +26,10 @@ Regroupe les clubs, les équipes
 Regroupe les différentes ligues dans lesquelles les clubs peuvent jouer
 
 ## Stade
-Regroupe les stades
+Regroupe les stades. Un stade peut appartenir à plusieurs clubs mais un club n'a qu'un stade. Cette exception, bien que rare, existe dans le cas de l'AC Milan et de l'Inter Milan.
 
 ## Matchs
 Regroupe différents matchs. Entité liée aux entités club, championnat, stade et goal.
 
 ## Goal
-Cette entité permet de répertorié les goals marqués par tel ou tel joueur dans tel ou tel match
+Cette entité permet de répertorié les goals marqués par une personne et durant quel match.
